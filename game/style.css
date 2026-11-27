@@ -1,0 +1,4 @@
+*{box-sizing:border-box}html,body{margin:0;padding:0;background:#2b1d12;font-family:Georgia,'Times New Roman',serif}
+#wrap{max-width:1280px;margin:0 auto;padding:12px}
+canvas{display:block;width:100%;height:auto;border:4px solid #f5c542;border-radius:14px;background:#ffe9b0;box-shadow:0 10px 40px rgba(0,0,0,.5)}
+#hint{text-align:center;color:#f5c542;font-size:14px;padding:10px 4px 0;letter-spacing:.4px}
